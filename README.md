@@ -1,5 +1,4 @@
-<img src="./hedgehog.svg" width="100%" alt="A solar hedgehog with glowing LED eyes waiting at a traffic light at night">
-<img width="1200" height="300" alt="hedgehog" src="https://github.com/user-attachments/assets/0c4bfbeb-8e91-4bfe-a01b-457e4894e09d" />
+<img width="1200" height="300" alt="A solar hedgehog with glowing LED eyes waiting at a traffic light at night" src="https://github.com/user-attachments/assets/0c4bfbeb-8e91-4bfe-a01b-457e4894e09d" />
 
 # Hi, I'm Merkomass 👋
 
