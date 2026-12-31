@@ -1,11 +1,49 @@
-<h1 align="center">Hi, I'm MerkomassDev</h1>
+<img src="./hedgehog.svg" width="100%" alt="A solar hedgehog with glowing LED eyes waiting at a traffic light at night">
+<img width="1200" height="300" alt="hedgehog" src="https://github.com/user-attachments/assets/0c4bfbeb-8e91-4bfe-a01b-457e4894e09d" />
 
-- 💬 Ask me about **bananas**
+# Hi, I'm Merkomass 👋
 
-- 📫 How to reach me - **actually don't reach out to me.**
+Programmer and applied electrical engineering student. I like to sit at the place where software meets hardware, and I've been running Arch for years (you were going to find out anyway)
 
-- Be thoughtful and considerate with your changes, someone else's code is their temple so don't walk in with your muddy shoes on :)
+### What I'm working on
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
+- 📱 **Mobile and embedded:** a React Native Android app that talks to hardware over NFC and to a backend over MQTT
+- 🖥️ **Self-hosting:** my own Debian server running Immich behind Tailscale, plus a Forge Minecraft server on a version almost older than some of its players
+- ⚡ **Electronics:** starting to design and build my own circuits
 
+### Ideas on my desk
+ 
+I have a soft spot for traffic infrastructure, and for one hedgehog:
+ 
+- 🦔 A smarter solar hedgehog. He's plastic, was a gift, has a solar panel on his back, and his two LED eyes light up at night. He's getting USB-C charging, among other upgrades.
+- 🚦 A model 4-way intersection with pedestrian crossings, bus and emergency vehicle priority, and scheduling that predicts traffic
+- 🚆 ETCS simulated in hardware, on a model railway with working signals
+- 💡 A street lighting controller with some smart and cost cutting features
+- 🚗 A model of car brakes and ABS, spread across several microcontrollers, just like the real thing
+
+
+
+### Tools
+
+![JavaScript](https://img.shields.io/badge/JavaScript-222?style=flat-square&logo=javascript)
+![React Native](https://img.shields.io/badge/React_Native-222?style=flat-square&logo=react)
+![MQTT](https://img.shields.io/badge/MQTT-222?style=flat-square&logo=mqtt)
+![Arch Linux](https://img.shields.io/badge/Arch_Linux-222?style=flat-square&logo=archlinux)
+![Debian](https://img.shields.io/badge/Debian-222?style=flat-square&logo=debian)
+![Tailscale](https://img.shields.io/badge/Tailscale-222?style=flat-square&logo=tailscale&logoColor=white)
+
+### Daily setup
+
+```text
+os        Arch Linux (btw)
+uptime    years, spiritually
+wm        sway
+shell     zsh
+terminal  kitty
+```
+
+### Also
+
+- I've written JavaScript professionally for years. We are still not friends.
+- Interested in diving into lower level languages (C/C++)
+- Off the keyboard: metal, guitar, mountains and fixing cars (and everything else that comes to mind).
